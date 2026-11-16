@@ -84,7 +84,7 @@ function AppLayout() {
 function App() {
   return (
     <PropertiesProvider>
-      <BrowserRouter>
+      <BrowserRouter basename="/EstateSpace">
         <AppLayout />
       </BrowserRouter>
     </PropertiesProvider>
