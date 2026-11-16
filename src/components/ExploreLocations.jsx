@@ -1,30 +1,32 @@
 
 
 
+
 import { Link } from "react-router-dom";
+
+import lagosImage from "../assets/locations/lagos.webp";
+import abujaImage from "../assets/locations/abuja.webp";
+import portHarcourtImage from "../assets/locations/port-harcourt.webp";
 
 const locations = [
   {
     name: "Lagos",
     description: "Explore opportunities across Nigeria's commercial hub.",
-    image:
-      "https://upload.wikimedia.org/wikipedia/commons/0/06/Aerial_view_of_victoria_island_in_Lagos%2C_Nigeria.jpg",
+    image: lagosImage,
     link: "/properties.html?location=Lagos",
     featured: true,
   },
   {
     name: "Abuja",
     description: "Discover spaces in Nigeria's capital.",
-    image:
-      "https://upload.wikimedia.org/wikipedia/commons/a/af/Aso_Rock_%2C_Abuja.jpg",
+    image: abujaImage,
     link: "/properties.html?location=Abuja",
     imagePosition: "object-[center_70%]",
   },
   {
     name: "Port Harcourt",
     description: "Find your next space in the Garden City.",
-    image:
-      "https://upload.wikimedia.org/wikipedia/commons/3/39/The_Port_Harcourt_Tower.jpg",
+    image: portHarcourtImage,
     link: "/properties.html?location=Port%20Harcourt",
     imagePosition: "object-[center_95%]",
   },
@@ -34,8 +36,6 @@ function ExploreLocations() {
   return (
     <section className="bg-[#F7F4EC] py-5 sm:py-8 lg:py-10">
       <div className="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12">
-
-        {/* Section heading */}
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-5 mb-10 sm:mb-12">
           <div>
             <p className="text-[#173D35] text-xs font-semibold uppercase tracking-[0.2em] mb-4">
@@ -55,10 +55,7 @@ function ExploreLocations() {
           </p>
         </div>
 
-        {/* Location images */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
-
-          {/* Lagos - Featured location */}
           <Link
             to={locations[0].link}
             className="group relative min-h-[340px] sm:min-h-[430px] lg:min-h-[620px] overflow-hidden"
@@ -66,6 +63,10 @@ function ExploreLocations() {
             <img
               src={locations[0].image}
               alt="Aerial view of Victoria Island, Lagos"
+              width="1200"
+              height="800"
+              loading="lazy"
+              decoding="async"
               className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
             />
 
@@ -91,9 +92,7 @@ function ExploreLocations() {
             </div>
           </Link>
 
-          {/* Abuja and Port Harcourt */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-5 lg:min-h-[700px]">
-
             {locations.slice(1).map((location) => (
               <Link
                 key={location.name}
@@ -107,6 +106,10 @@ function ExploreLocations() {
                       ? "Aso Rock in Abuja"
                       : "Port Harcourt Tower"
                   }
+                  width="1200"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
                   className={`absolute inset-0 w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105 ${location.imagePosition}`}
                 />
 
@@ -132,7 +135,6 @@ function ExploreLocations() {
                 </div>
               </Link>
             ))}
-
           </div>
         </div>
       </div>

@@ -1,6 +1,6 @@
 
 const propertyImageFiles = import.meta.glob(
-  "../assets/property-images/**/*.webp",
+  "../assets/optimized-property-images/**/*.webp",
   {
     eager: true,
     query: "?url",
@@ -10,7 +10,7 @@ const propertyImageFiles = import.meta.glob(
 
 function getPropertyImages(folder, coverFilename) {
   const folderImages = Object.entries(propertyImageFiles)
-    .filter(([path]) => path.includes(`/property-images/${folder}/`))
+    .filter(([path]) => path.includes(`/optimized-property-images/${folder}/`))
     .sort(([a], [b]) => a.localeCompare(b));
 
   const cover = folderImages.find(([path]) =>
