@@ -1,6 +1,7 @@
 
 
 
+import { Link } from "react-router-dom";
 
 const locations = [
   {
@@ -58,8 +59,8 @@ function ExploreLocations() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
 
           {/* Lagos - Featured location */}
-          <a
-            href={locations[0].link}
+          <Link
+            to={locations[0].link}
             className="group relative min-h-[340px] sm:min-h-[430px] lg:min-h-[620px] overflow-hidden"
           >
             <img
@@ -88,15 +89,15 @@ function ExploreLocations() {
                 <span aria-hidden="true">→</span>
               </span>
             </div>
-          </a>
+          </Link>
 
           {/* Abuja and Port Harcourt */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-5 lg:min-h-[700px]">
 
             {locations.slice(1).map((location) => (
-              <a
+              <Link
                 key={location.name}
-                href={location.link}
+                to={location.link}
                 className="group relative min-h-[280px] sm:min-h-[300px] lg:min-h-0 lg:flex-1 overflow-hidden"
               >
                 <img
@@ -129,7 +130,7 @@ function ExploreLocations() {
                     <span aria-hidden="true">→</span>
                   </span>
                 </div>
-              </a>
+              </Link>
             ))}
 
           </div>

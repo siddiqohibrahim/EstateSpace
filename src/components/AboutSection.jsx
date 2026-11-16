@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 
 export default function AboutSection() {
   return (
@@ -47,13 +48,13 @@ export default function AboutSection() {
               new opportunities, we're here to make the journey simpler.
             </p>
 
-            <a
-              href="/about.html"
+            <Link
+              to="/about.html"
               className="inline-flex items-center justify-center gap-3 bg-[#173D35] !text-white px-6 py-3.5 text-sm font-semibold mt-8 hover:bg-[#245448] transition-colors"
             >
               Discover Our Story
               <span aria-hidden="true">&rarr;</span>
-            </a>
+            </Link>
           </div>
 
         </div>

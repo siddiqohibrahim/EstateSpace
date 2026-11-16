@@ -139,7 +139,7 @@ const handleSubmit = async (event) => {
               </button>
 
               <a
-                href="https://wa.me/2349125037013"
+                href="https://wa.me/2349020824543"
                 target="_blank"
                 rel="noreferrer"
                 className="rounded-lg border border-[#173D35]/30 px-7 py-3.5 text-sm font-semibold text-[#173D35] transition hover:bg-white"
@@ -208,7 +208,7 @@ const handleSubmit = async (event) => {
             </a>
 
             <a
-              href="https://wa.me/2349125037013"
+              href="https://wa.me/2349020824543"
               target="_blank"
               rel="noreferrer"
               className="rounded-xl border border-gray-100 p-6 transition hover:-translate-y-1 hover:shadow-md"
@@ -597,7 +597,7 @@ const handleSubmit = async (event) => {
           </div>
 
           <a
-            href="https://wa.me/2349125037013"
+            href="https://wa.me/2349020824543"
             target="_blank"
             rel="noreferrer"
             className="inline-flex shrink-0 items-center justify-center rounded-lg bg-[#F7F4EC] px-8 py-4 text-sm font-semibold text-[#173D35] transition hover:bg-white"

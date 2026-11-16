@@ -19,7 +19,7 @@ function PropertyEnquiry({ property }) {
           ? " / year"
           : "";
 
-  const whatsappNumber = "2349125037013";
+  const whatsappNumber = "2349020824543";
 
   const message = encodeURIComponent(
     `Hello EstateSpace, I am interested in ${property.name} located at ${property.location}. I would like to know more about this property.`

@@ -1,6 +1,6 @@
 
 function WhatsAppButton() {
-  const phoneNumber = "2349125037013";
+  const phoneNumber = "2349020824543";
 
   const message = encodeURIComponent(
     "Hello EstateSpace, I'm interested in making a property enquiry."

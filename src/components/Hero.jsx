@@ -38,20 +38,20 @@ export default function Hero() {
           {/* Hero Buttons */}
           <div className="flex w-full flex-nowrap items-center justify-center gap-3 sm:gap-3 mt-6">
 
-            <a
-              href="/properties.html"
+            <Link
+              to="/properties.html"
               className="inline-flex items-center justify-center gap-3 bg-[#173D35] !text-white px-2.5 sm:px-6 py-3.5 text-sm font-semibold hover:bg-[#245448] transition-colors"
             >
               Explore Properties
               <span aria-hidden="true">&rarr;</span>
-            </a>
+            </Link>
 
-            <a
-              href="/contact.html"
+            <Link
+              to="/contact.html"
               className="inline-flex items-center justify-center border border-[#173D35] text-[#173D35] px-2.5 sm:px-6 py-3.5 text-sm font-semibold hover:bg-[#173D35] hover:!text-white transition-colors"
             >
               Contact Us
-            </a>
+            </Link>
 
           </div>
         </div>
