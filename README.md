@@ -6,7 +6,7 @@ EstateSpace is a real estate web platform designed to simplify property discover
 
 The platform combines a responsive user interface with backend services, database integration, and administrative functionality to support property-related operations.
 
-## 🚀 Key Features
+##  Key Features
 
 - **Property Discovery:** Browse available properties and explore their details.
 - **Property Categories:** Explore residential properties, commercial spaces, and land.
@@ -17,7 +17,7 @@ The platform combines a responsive user interface with backend services, databas
 - **Authentication:** Secure user authentication and access management.
 - **Responsive Interface:** Designed for desktop, tablet, and mobile devices.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 | Technology | Purpose |
 |---|---|
@@ -32,7 +32,7 @@ The platform combines a responsive user interface with backend services, databas
 | Supabase Edge Functions | Server-side functionality |
 | Git & GitHub | Version control |
 
-## ⚙️ Application Architecture
+##  Application Architecture
 
 EstateSpace integrates frontend components with Supabase backend services.
 
@@ -42,15 +42,15 @@ EstateSpace integrates frontend components with Supabase backend services.
 - Supabase Edge Functions for property submission and administrative review.
 - Administrative functionality for managing property listings.
 
-## 🌐 Live Application
+##  Live Application
 
 [Visit EstateSpace](https://siddiqohibrahim.github.io/EstateSpace/)
 
-## 📂 Repository
+##  Repository
 
 [View EstateSpace on GitHub](https://github.com/siddiqohibrahim/EstateSpace)
 
-## 📌 Project Status
+##  Project Status
 
 Completed project.
 
