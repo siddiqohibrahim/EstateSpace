@@ -17,6 +17,20 @@ The platform combines a responsive user interface with backend services, databas
 - **Authentication:** Secure user authentication and access management.
 - **Responsive Interface:** Designed for desktop, tablet, and mobile devices.
 
+## Screenshots
+
+### Homepage
+![EstateSpace Homepage](screenshots/homepage.png)
+
+### Property Listings
+![EstateSpace Property Listings](screenshots/properties.png)
+
+### Property Details
+![EstateSpace Property Details](screenshots/property-details.png)
+
+### Admin Dashboard
+![EstateSpace Admin Dashboard](screenshots/admin-dashboard.png)
+
 ##  Technology Stack
 
 | Technology | Purpose |
