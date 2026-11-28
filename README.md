@@ -1,88 +1,58 @@
-# EstateSpace
+# EstateSpace | Real Estate Web Platform
 
-**Find a Place. Make It Yours.**
+**Find the Space. Own the Possibilities.**
 
-EstateSpace is a real-estate platform designed to make discovering, buying, renting, and listing properties easier. It connects property seekers with property owners through a straightforward digital experience.
+EstateSpace is a real estate web platform designed to simplify property discovery and listing. It provides users with a digital space to explore properties, discover buying and rental opportunities, and submit property listings.
 
-## About the Project
+The platform combines a responsive user interface with backend services, database integration, and administrative functionality to support property-related operations.
 
-EstateSpace provides a platform for exploring residential and commercial properties, viewing property details, making enquiries, and submitting properties for review.
+## 🚀 Key Features
 
-The platform is designed to accommodate different property categories, from apartments and family homes to commercial spaces and land.
+- **Property Discovery:** Browse available properties and explore their details.
+- **Property Categories:** Explore residential properties, commercial spaces, and land.
+- **Buying and Renting:** Discover properties based on different property needs.
+- **Property Submission:** Submit property listings for administrative review.
+- **Property Enquiries:** Contact property representatives about available listings.
+- **Admin Dashboard:** Review submitted properties and manage listing approvals.
+- **Authentication:** Secure user authentication and access management.
+- **Responsive Interface:** Designed for desktop, tablet, and mobile devices.
 
-## Key Features
+## 🛠️ Technology Stack
 
-- **Property Discovery:** Browse available properties and explore property details.
-- **Buy and Rent:** Explore properties based on your housing needs.
-- **Property Listings:** Property owners can submit properties for consideration.
-- **Property Enquiries:** Interested visitors can make enquiries about listings.
-- **Property Management:** An administrative dashboard supports property review and management.
-- **Listing Terms:** Clear information about property submission requirements and applicable terms.
-- **Responsive Design:** Designed to work across desktop, tablet, and mobile screens.
+| Technology | Purpose |
+|---|---|
+| React | Frontend development |
+| Vite | Development and build tooling |
+| JavaScript | Application functionality |
+| Tailwind CSS | Styling and responsive layouts |
+| Supabase | Backend services |
+| PostgreSQL | Relational database |
+| SQL | Database operations |
+| Supabase Authentication | User authentication |
+| Supabase Edge Functions | Server-side functionality |
+| Git & GitHub | Version control |
 
-## Technology Stack
+## ⚙️ Application Architecture
 
-- React
-- Vite
-- Tailwind CSS
-- JavaScript
-- Supabase
-- HTML and CSS
+EstateSpace integrates frontend components with Supabase backend services.
 
-## Getting Started
+- PostgreSQL database for storing application data.
+- Supabase Authentication for user authentication.
+- Supabase Storage for property images.
+- Supabase Edge Functions for property submission and administrative review.
+- Administrative functionality for managing property listings.
 
-To run EstateSpace locally:
+## 🌐 Live Application
 
-### 1. Clone the repository
+[Visit EstateSpace](https://siddiqohibrahim.github.io/EstateSpace/)
 
-```bash
-git clone https://github.com/siddiqohibrahim/EstateSpace.git
-```
-
-### 2. Navigate into the project
-
-```bash
-cd EstateSpace
-```
-
-### 3. Install dependencies
-
-```bash
-npm install
-```
-
-### 4. Configure environment variables
-
-Create a `.env.local` file in the project root and add the required Supabase configuration:
-
-```env
-VITE_SUPABASE_URL=your_supabase_project_url
-VITE_SUPABASE_ANON_KEY=your_supabase_publishable_key
-```
-
-Use your actual Supabase project values. Never commit secret service-role keys or other private credentials.
-
-### 5. Start the development server
-
-```bash
-npm run dev
-```
-
-Open the local URL provided by Vite in your browser.
-
-## Build for Production
-
-```bash
-npm run build
-```
-
-## Project Status
-
-EstateSpace is under active development. Features and improvements are being added as the platform progresses toward production.
-
-## Repository
+## 📂 Repository
 
 [View EstateSpace on GitHub](https://github.com/siddiqohibrahim/EstateSpace)
+
+## 📌 Project Status
+
+Completed project.
 
 ---
 
